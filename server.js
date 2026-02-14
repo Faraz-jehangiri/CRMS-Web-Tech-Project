@@ -11,13 +11,11 @@ app.use(bodyParser.json());
 
 // MySQL Database Connection
 const db = mysql.createConnection({
-  host: 'shinkansen.proxy.rlwy.net',
+  host: 'localhost',
   user: 'root',
-  password: 'YuNRtcwfoadVlwzcrsFmmDJDvjSUDsTZ',
-  database: 'railway',
-  port: 24631
+  password: 'farazop321',
+  database: 'attendance_system'
 });
-
 
 // Connect to MySQL
 db.connect((err) => {
